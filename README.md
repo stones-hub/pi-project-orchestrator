@@ -36,16 +36,16 @@ Skill 本身不是操作系统级沙箱，也不代管你的 Pi 全局 `AGENTS.m
 ## 安装（推荐：固定 tag 的 Git 安装）
 
 ```bash
-pi install git:github.com/stones-hub/pi-project-orchestrator@v0.3.0
+pi install git:github.com/stones-hub/pi-project-orchestrator@v0.3.1
 ```
 
 只在当前项目生效、不改全局配置：
 
 ```bash
-pi install git:github.com/stones-hub/pi-project-orchestrator@v0.3.0 -l
+pi install git:github.com/stones-hub/pi-project-orchestrator@v0.3.1 -l
 ```
 
-`v0.3.0` 已发布；以上命令会安装固定 tag，不会自动跟随后续版本。
+`v0.3.1` 已发布；以上命令会安装固定 tag，不会自动跟随后续版本。
 
 安装完成后确认包已注册：
 

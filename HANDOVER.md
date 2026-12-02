@@ -1,14 +1,13 @@
 # Handover
 
-## 当前状态：v0.3.0 已发布，main 上有发布后的文档修正
+## 当前状态：v0.3.1 发布
 
-- `main` 已推送到 `origin/main`，包含 v0.3.0 之后的两个文档 commit：
-  `81de282`（README 更新）和 `1a8fdd3`（`claude-code.md` 修正与本文件更新），
-  以及之后仅同步本文件状态的 commit。
-- `v0.3.0` annotated tag 指向 `c9d267742d7a33ab0f67add362be10a8a25f1a72`，已推送。
-- 本机 Pi 已通过 `git:github.com/stones-hub/pi-project-orchestrator@v0.3.0`
-  安装，checkout 为 `c9d2677`，Skill 可正常加载使用。
-- 文档修正尚未进入任何 tag；本机安装固定在 `v0.3.0`，不包含这些修正。
+- `v0.3.1` 是纯文档补丁版本，包含 v0.3.0 之后的 README 更新和
+  `references/claude-code.md` 修正；版本元数据（package.json、CHANGELOG、安装
+  命令）在打 tag 的同一个 commit 中更新。tag 与 GitHub Release 均为 `v0.3.1`。
+- 本机 Pi 全局安装从 `@v0.3.0` 升级为
+  `git:github.com/stones-hub/pi-project-orchestrator@v0.3.1`。
+- 上一版本 `v0.3.0` tag 指向 `c9d267742d7a33ab0f67add362be10a8a25f1a72`。
 
 ## 本轮工作：run-claude 参数构造只读调查
 
@@ -44,4 +43,3 @@ session `1a7feace-3209-426f-9c7b-ab614f9ab1df`）通过 `run-claude --mode inves
 ## 下一步
 
 1. 需要时授权委派 Claude Code 补齐上面列出的 `run-claude` 测试。
-2. 需要让本机安装拿到文档修正时，另行决定是否发布新版本 tag。

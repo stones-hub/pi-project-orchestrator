@@ -3,6 +3,20 @@
 本文件记录 `pi-project-orchestrator` 各版本的内容。格式参考
 [Keep a Changelog](https://keepachangelog.com/)。
 
+## [v0.3.1] — 2026-12-02
+
+仅文档修正，wrapper 与 Skill 行为不变。
+
+### 变更
+
+- `references/claude-code.md` 与 `scripts/run-claude` 实际行为对齐：补全只读
+  命令示例的续行符；说明 `--model` 只拒绝缺失/空字符串、不做 trim；
+  `canonicalModel` 不是字符串时才退回 key；`executor_unavailable` 覆盖
+  `ENOENT`、`EACCES`、`ENOTDIR`；`usage` 同时出现在摘要中；`--resume ""`
+  视为未传；新增工作目录默认值、退出码 0/1/2/3 和 `blocked` 不产生证据文件
+  的说明；修复 `is_error` 表格行断裂。
+- README 同步 Pi 0.86.0；README 与安装指南的固定 tag 安装命令更新为 `v0.3.1`。
+
 ## [v0.3.0] — 2026-09-20
 
 ### 新增

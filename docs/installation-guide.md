@@ -20,17 +20,17 @@ Pi 原生支持从 Git 仓库安装 package，`package.json` 已声明
 固定 tag 安装（全局，写入 `~/.pi/agent/settings.json`）：
 
 ```bash
-pi install git:github.com/stones-hub/pi-project-orchestrator@v0.3.0
+pi install git:github.com/stones-hub/pi-project-orchestrator@v0.3.1
 ```
 
 只在当前项目生效（写入项目 `.pi/settings.json`，不改全局配置）：
 
 ```bash
-pi install git:github.com/stones-hub/pi-project-orchestrator@v0.3.0 -l
+pi install git:github.com/stones-hub/pi-project-orchestrator@v0.3.1 -l
 ```
 
-> 以上命令将在 `v0.3.0` tag 创建并推送后可用。tag、commit、push 分别需要授权；
-> 发布前可改用下方的“不写入 settings 的试用方式”或“本地开发方式”。
+> `v0.3.1` 已发布；以上命令安装固定 tag，不会自动跟随后续版本。需要试用未发布
+> 改动时，可改用下方的“不写入 settings 的试用方式”或“本地开发方式”。
 
 安装完成后：
 
@@ -160,7 +160,7 @@ codex --sandbox read-only --ask-for-approval never --cd "$PWD" --model <model> e
   ```text
   $ pi list
   User packages:
-    git:github.com/stones-hub/pi-project-orchestrator@v0.3.0
+    git:github.com/stones-hub/pi-project-orchestrator@v0.3.1
       $HOME/.pi/agent/git/github.com/stones-hub/pi-project-orchestrator
   ```
 

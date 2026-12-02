@@ -1,6 +1,6 @@
 {
   "name": "pi-project-orchestrator",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "private": true,
   "description": "Pi Skill package for project-development-orchestrator: SKILL.md, references, templates and three thin CLI wrapper scripts (run-claude, run-cursor, run-codex).",
   "type": "commonjs",
